@@ -155,7 +155,7 @@ const App = () => {
 
       <button className="reset-btn" onClick={()=>{
         dispatch({type:"reset"});
-      }}>Reset Students</button>
+      }}>Reset Student</button>
     </div>
   );
 };
